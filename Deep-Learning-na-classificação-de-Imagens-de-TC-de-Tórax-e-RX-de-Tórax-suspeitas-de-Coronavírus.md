@@ -40,6 +40,8 @@ _Cientistas e Grupos de Medicina Baseada em Evidências_ – A ferramenta é abe
 ***
 
 **VGG16 + CAM**. O modelo proposto consiste nos _layers_ de convolução de uma VGG16 treinada para o conjunto de dados _imagenet_.
+
+![](https://drive.google.com/open?id=1yoc3_daACT-kKPf6ciRRZO-ZGLbwFTls)
  
 Para treinamento da rede com pouca quantidade de dados congelamos os quatro primeiros blocos de convolução + _pooling_ e retreinamos apenas o ultimo layer:
 
@@ -54,20 +56,33 @@ Após a aplicação do _Global Average Pooling_ passamos o output para uma funç
 A grande vantagem dessa arquitetura é a possibilidade geração do CAM (_Classification Activation Map_) que torna visíveis as informações aprendidas pelo modelo. Isso nos ajuda a eliminar o problema da “Caixa preta” e nos permite além de realizar a classificação nos mostrar as regiões das imagens que foram relevantes para a tomada de decisão da rede. Essa rede quando bem treinada pode ser uma ferramenta relevante principalmente para funções que envolvam análise de padrões visuais em imagens.
 
 **Parâmetros gerais do modelo:**
+
 Abaixo seguem os parâmetros utilizados para treino desse modelo.
+
 _Learning rate_: 0.01
+
 _Activation_: Softmax
+
 _Otimizador_: SGD
+
 _Input_shape_: (170,256,3)
+
 _Output_shape_: 2
+
 _Classes_: Normal e Coronavírus Suspeito
+
 _Loss function_: binary_crossentropy.
 
+
 **Informações de treino:**
+
 _Aguardando geração dos dados._
 
+
 **Informações de performance do modelo:**
+
 _Aguardando geração dos dados._
+
 
 **Demais considerações:**
 
