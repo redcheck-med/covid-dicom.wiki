@@ -41,17 +41,26 @@ _Cientistas e Grupos de Medicina Baseada em Evidências_ – A ferramenta é abe
 
 **VGG16 + CAM**. O modelo proposto consiste nos _layers_ de convolução de uma VGG16 treinada para o conjunto de dados _imagenet_.
 
-![](https://drive.google.com/open?id=1yoc3_daACT-kKPf6ciRRZO-ZGLbwFTls)
- 
+![](https://i.ibb.co/sQ45cX8/Captura-de-tela-2020-03-22-08-26-39.jpg) 
+
+
 Para treinamento da rede com pouca quantidade de dados congelamos os quatro primeiros blocos de convolução + _pooling_ e retreinamos apenas o ultimo layer:
 
- 
+![](https://i.ibb.co/0hWrmnh/Captura-de-tela-2020-03-22-08-27-12.jpg)
+
+
 
 No output do ultimo bloco de convolução aplicamos o _Global Pooling_, que facilita a interpretação das informações aprendidas pelas redes e diminui a necessidade de regularização. Em contraste com as arquiteturas tradicionais temos um modelo mais simples, interpretável e com menor custo computacional. Em conjunto com as _features_ já aprendidas pela VGG16 temos em mãos um modelo robusto e interpretável.
- 
+
+
+![](https://i.ibb.co/vxjpp2Z/Captura-de-tela-2020-03-22-08-29-05.jpg)
+
+
 Após a aplicação do _Global Average Pooling_ passamos o output para uma função _Softmax_ e geramos o resultado da classificação.
 
  
+![](https://i.ibb.co/Pc3MMp9/Captura-de-tela-2020-03-22-08-29-56.jpg)
+
 
 A grande vantagem dessa arquitetura é a possibilidade geração do CAM (_Classification Activation Map_) que torna visíveis as informações aprendidas pelo modelo. Isso nos ajuda a eliminar o problema da “Caixa preta” e nos permite além de realizar a classificação nos mostrar as regiões das imagens que foram relevantes para a tomada de decisão da rede. Essa rede quando bem treinada pode ser uma ferramenta relevante principalmente para funções que envolvam análise de padrões visuais em imagens.
 
@@ -103,9 +112,21 @@ redcheck@redcheck.com.br
 
 
 
+
+
+***
+
 _**English version:**_
 
+***
+
+
+***
+
 GENERAL PROJECT DATA:
+
+***
+
 
 REDCHECK INTERMEDIACAO E TECNOLOGIA LTDA, a private legal entity, registered with CNPJ / MF under nº 33.448.874 / 0001-65, headquartered at Rua Oscar Freire, nº 2040, CEP 05409-011 - SP - Brazil, operates with Telemedicine and Artificial Intelligence applied to medical images.
 In the face of the crisis caused by the Coronavirus-related pandemic, we decided to establish an OpenSource and Collaborative project (non-profit) aiming to create artificial intelligence to support medical decision-making in CT scans of the chest and chest radiography, for this we established a partnership with Delta Hub, as well as support from several institutions whose logos are on the project page:
@@ -116,14 +137,27 @@ To concretize the creation of these tools, we ask for the collaboration of all d
 The images are the property of those who send them, is anonymized, and kept for access only by them, preventing the principles governing the safeguarding of patient data from being violated, as is already RedCheck's practice.
 RedCheck uses a platform with end-to-end encryption, and multiple backup systems for the security of the data sent. All registered users have a confirmed identity, as well as patients.
 
+
+
+***
+
 COLLABORATION MODEL:
+
+***
+
+
 Doctors and Clinics - All duly accredited doctors and clinics can participate by sending images on the platform and using the predictions made by Artificial Intelligence, without any present or future cost.
 Patients - As the system has an embedded system for sending reports by e-mail or through Token, they can use the platform to monitor the descriptions of their exams, if necessary, without any present or future cost.
 Scientists and Artificial Intelligence and Computer Vision Groups - Due to the sensitive characteristics and principles that govern the safeguarding of patient data, we will not be able to make the database available to the public, however, suggested models can be sent for training in the dataset, being the results obtained promptly published on this page and sent to the group, along with performance ranking.
 Scientists and Evidence-Based Medicine Groups - The tools are open for doctors to send their exams and check the Artificial Intelligence (AI) classification performance, in addition, the AI model itself will be made available on this page so that it can be implemented and tested on other platforms. It is of fundamental importance to the external validation of the results by research groups; we are available for any clarifications.
 
 
+***
+
 THE CURRENT MODEL OF ARTIFICIAL INTELLIGENCE:
+
+***
+
 
 VGG16 + CAM. The proposed model consists of the convolution layers of a VGG16 trained for the imagenet data set.
  
@@ -158,7 +192,12 @@ Awaiting data generation.
 Other considerations:
 The model above is an initial proposal to develop a solution that helps healthcare professionals to detect patterns in imaging tests for Coronavirus infection quickly and easily. We are available to include new implementations and ideas to improve the model's performance.
 
+***
+
 Contact details:
+
+***
+
 julio.c.p.rocha@gmail.com ML RedCheck engineer.
 OR
 redcheck@redcheck.com.br
