@@ -1,10 +1,15 @@
 ***
 **List of Research Papers:**
 ***
-Search:
+**Searchs:**
+
+https://www.medrxiv.org/search/artificial%252Bintelligence%252Bcoronavirus
 
 https://pubmed.ncbi.nlm.nih.gov/?term=Deep+Learning+coronavirus
 
+https://arxiv.org/search/?query=artificial+intelligence+coronavirus&searchtype=all&source=header
+
+**Papers:**
 - Deep Learning System to Screen Coronavirus Disease 2019 Pneumonia Xiaowei Xu. https://arxiv.org/abs/2002.09334
 - Deep learning-based model for detecting 2019 novel coronavirus pneumonia on high-resolution computed tomography: a prospective study. Jun CheN. https://www.medrxiv.org/content/10.1101/2020.02.25.20021568v2
 - Deep learning Enables Accurate Diagnosis of Novel Coronavirus (COVID-19) with CT images Ying Song. https://www.medrxiv.org/content/10.1101/2020.02.23.20026930v1
@@ -17,3 +22,6 @@ https://pubmed.ncbi.nlm.nih.gov/?term=Deep+Learning+coronavirus
 - An Ophthalmologist's Guide to Deciphering Studies in Artificial Intelligence
 Ting, Daniel S.W.Lee, Aaron Y.Wong, Tien Y. et al.
 Ophthalmology, Volume 126, Issue 11, 1475 - 1479
+
+**Others**
+- https://lukeoakdenrayner.wordpress.com/2020/03/23/ct-scanning-is-just-awful-for-diagnosing-covid-19/
