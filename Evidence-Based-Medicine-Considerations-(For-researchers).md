@@ -41,20 +41,35 @@ Além disso, o modelo .h5 das redes treinadas está disponível nesta página pa
 ***
 **Analisando dados à luz da medicina baseada em evidências:**
 ***
-- As descrições metodológicas das Inteligências Artificias utilizadas nestas ferramentas está disponível no Readme.md na descrição da página, para citação nos artigos.
-- Incentivamos a publicação de estudos com resultados negativos, de forma que se tenha clareza sobre as vantagens e limitações da tecnologia.
-- O desfecho esperado nas publicações deve ser estabelecido no projeto da pesquisa, de forma a não ocorrer busca de desfechos em segundo momento somente por seu otimismo.
+**Dados sobre as Inteligências Artificiais:**
+
+- As descrições metodológicas das Inteligências Artificias utilizadas nestas ferramentas estão disponíveis no Readme.md na descrição da página, para citação nos artigos.
+- Os grupos de teste são separados randomicamente com 20% das imagens do dataset total, não utilizando imagens do mesmo paciente utilizadas no grupo de treino ou validação interna.
+- O treinamento das redes é feito com grupos balanceados, sua validação interna com grupos desbalanceados que respeitam a prevalência global da doença em meio aos exames enviados.
+
+**A Base de Dados:**
+
 - A base de dados do treinamento da rede se constitui no momento de: Imagens de radiografia de tórax e tomografia computadorizada de tórax enviadas por diversas clínicas e hospitais em todo o Brasil, clínicas que estão na linha de frente ao combate do coronavírus. Os dados do perfil demográfico dessa população serão constantemente atualizados na página para citação, bem como a etapa na linha de cuidados onde foram coletados.
-- Os grupos de teste são separados randomicamente com 20% das imagens do dataset total, não utilizando imagens do mesmo paciente utilizadas no grupo de treino.
 - A classificação das imagens nos grupos com Covid Suspeito, Normal, Outros se dá por médicos devidamente registrados, com base em avaliação multimodal: sorológica, clínica, e de imagens.
 - Somente um médico avalia cada imagem enviada, não retemos dados sobre concordância interespecialistas até o momento.
 - Para ser classificada como Covid Confirmado na plataforma deve ser disponível um exame sorológico, os Exames Covid Suspeitos são assim confirmados por critérios de imagem e clínico-epidemiológicos ainda não bem consolidados devido ser recente a pandemia.
 - O espectro completo da apresentação de imagem da doença existe no database, não se fazendo restrição de imagens de pródromos ou evoluções em internação no momento.
-- O treinamento das redes é feito com grupos balanceados, sua validação interna com grupos desbalanceados que respeitam a prevalência global da doença em meio aos exames enviados.
 - Não foram excluídos quaisquer grupos de imagem ou pacientes até o momento.
+
+
+**Sobre as publicações:**
+
+- Incentivamos a publicação de estudos com resultados negativos, de forma que se tenha clareza sobre as vantagens e limitações da tecnologia.
+- O desfecho esperado nas publicações deve ser estabelecido no projeto da pesquisa, de forma a não ocorrer busca de desfechos em segundo momento somente por seu otimismo.
 - Estimulamos publicações com dados nunca apresentados até a pesquisa na plataforma, bem como divulgação dos dados em matrizes de confusão (Tabelas de Contingência), com o máximo de métricas possíveis: Sensibilidade (Recall), Especificidade, Valor Preditivo Positivo (Precision), Valor Preditivo Negativo, Erro tipo 1, Erro tipo 2, Acurácia, F1-Score, Razão de Verossimilhança positiva e negativa.
 - Se utilizados grupos desbalanceados na validação externa orientamos o uso da Curva Precision-Recall ao invés da Curva ROC tradicional devido sua melhor aplicabilidade nesses casos.
+- Encorajamos publicações sobre o impacto dessas ferramentas criadas no desfecho clínico dos casos, evitando _Lead Time Bias_, com diagnósticos precoces sem impacto na morbimortalidade do paciente, ou mesmo _Overdiagnosis_, com diagnósticos de casos leves sem impacto na sua evolução natural.
 - Estamos a disposição para quaisquer esclarecimentos.
+
+
+**Crítica:**
+
+- 
 
 ***
 **Publicando dados:**
