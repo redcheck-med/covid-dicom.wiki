@@ -69,7 +69,8 @@ Além disso, o modelo .h5 das redes treinadas está disponível nesta página pa
 
 **Crítica:**
 
-- 
+- _Viés de Seleção_: Nosso dataset se constitui de pacientes que realizaram algum exame de imagem, portanto, para tal tiveram essa indicação na sua linha de cuidados, seja por uma internação ou suspeita de gravidade. A generalização das ferramentas de Inteligência Artificial presentes para a população geral, em modalidade de _screening_, não faz sentido devido seu perfil diferente e a apresentação clínica menos florida, além de sua reduzida chance pré-teste que têm impacto na acurácia.
+- _Critérios Diagnósticos Permissivos_: A situação pandêmica estabelece como critérios clínico-epidemiológicos para diagnótico protocolos bastante liberais, bem como os critérios radiológicos para análise das imagens, que muito facilmente se encaixariam em outros quadros respiratórios virais mais acentuados. Portanto, a aplicação da ferramenta atual fora do cenário pandêmico que vivemos, ou em populações que ainda não atingiram níveis de prevalência da infecção similares ao da base de dados deve ser vista com muita criticidade.
 
 ***
 **Publicando dados:**
