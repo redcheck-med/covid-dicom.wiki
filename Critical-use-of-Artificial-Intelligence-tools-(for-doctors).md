@@ -1,5 +1,5 @@
 ***
-**How to Use the Tools:**
+**When to Use the Tools:**
 ***
 - Your patient arrived at the health unit and has some clinical indication for imaging.
 
@@ -19,7 +19,7 @@
 ***
 PORTUGUÊS:
 ***
-**Como Usar as Ferramentas:**
+**Quando Usar as Ferramentas:**
 ***
 - Seu paciente chegou a unidade de saúde e possui alguma indicação clínica para o exame de imagem.
 
