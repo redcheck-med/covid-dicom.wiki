@@ -29,6 +29,9 @@ Also, the .h5 model of trained networks is available on this page for offline de
 - We encourage the publication of studies with negative results so that it is clear about the advantages and limitations of the technology.
 - The expected outcome in the papers must be established in the research project so that there is no search for outcomes in a second moment just for its optimism.
 - We encourage publications with data never presented until the research on the platform, as well as dissemination of data in confusion matrices (Contingency Tables), with the maximum possible metrics: Sensitivity (Recall), Specificity, Positive Predictive Value (Precision), Value Predictive Negative, Type 1 error, Type 2 error, Accuracy, F1-Score, Positive and Negative Likelihood Ratio.
+
+https://github.com/redcheck-med/covid-dicom/blob/master/Metrics_AI.py
+
 - If unbalanced groups are used in external validation, we advise the use of the Precision-Recall Curve instead of the traditional ROC Curve due to its better applicability in these cases.
 - We encourage publications about the impact of these tools created in the clinical outcome of cases, avoiding _Lead Time Bias_, with early diagnoses without effect on the patient's morbidity and mortality, or even _Overdiagnosis_, with diagnoses of mild cases without impact on their natural evolution.
 - We are available for any clarification.
@@ -77,6 +80,9 @@ Além disso, o modelo .h5 das redes treinadas está disponível nesta página pa
 - Incentivamos a publicação de estudos com resultados negativos, de forma que se tenha clareza sobre as vantagens e limitações da tecnologia.
 - O desfecho esperado nas publicações deve ser estabelecido no projeto da pesquisa, de forma a não ocorrer busca de desfechos em segundo momento somente por seu otimismo.
 - Estimulamos publicações com dados nunca apresentados até a pesquisa na plataforma, bem como divulgação dos dados em matrizes de confusão (Tabelas de Contingência), com o máximo de métricas possíveis: Sensibilidade (Recall), Especificidade, Valor Preditivo Positivo (Precision), Valor Preditivo Negativo, Erro tipo 1, Erro tipo 2, Acurácia, F1-Score, Razão de Verossimilhança positiva e negativa.
+
+https://github.com/redcheck-med/covid-dicom/blob/master/Metrics_AI.py
+
 - Se utilizados grupos desbalanceados na validação externa orientamos o uso da Curva Precision-Recall ao invés da Curva ROC tradicional devido sua melhor aplicabilidade nesses casos.
 - Encorajamos publicações sobre o impacto dessas ferramentas criadas no desfecho clínico dos casos, evitando _Lead Time Bias_, com diagnósticos precoces sem impacto na morbimortalidade do paciente, ou mesmo _Overdiagnosis_, com diagnósticos de casos leves sem impacto na sua evolução natural.
 - Estamos a disposição para quaisquer esclarecimentos.
